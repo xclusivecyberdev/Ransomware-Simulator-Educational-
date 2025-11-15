@@ -1,0 +1,14 @@
+# Educational Ransomware Simulator - Python Dependencies
+# For educational and cybersecurity training purposes only
+
+# Core cryptography library for encryption/decryption
+cryptography>=41.0.0
+
+# Optional: Enhanced logging and reporting
+colorama>=0.4.6  # Cross-platform colored terminal output
+
+# Development and testing dependencies (optional)
+pytest>=7.4.0  # For unit testing
+pytest-cov>=4.1.0  # Code coverage
+black>=23.0.0  # Code formatting
+flake8>=6.0.0  # Linting
